@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# virtual environment
+venv/
+.venv/
+
+# generated data (rebuilt by the app)
+chroma_db/
+data/*
+!data/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
